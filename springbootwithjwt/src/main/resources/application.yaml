@@ -1,0 +1,18 @@
+spring:
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://localhost:5432/jwtdb
+    username: postgres
+    password: Aai@8530
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+server:
+  port: 2025
+
+jwt:
+  secret: 34873894njh43j4h38489343jk4h3y483431jk43784y3
+  expiration: 86400000
